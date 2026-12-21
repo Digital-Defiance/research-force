@@ -87,7 +87,7 @@
     "happy-dom": "21.0.4",
     "hono": "^4.10.3",
     "oxlint": "^1.26.0",
-    "papaparse": "5.7.0",
+    "papaparse": "5.7.1",
     "pdfjs-dist": "6.4.299",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
